@@ -1,0 +1,42 @@
+﻿@model PH_Parking.Models.ApplicationUser
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+
+<div class="row">
+    <div class="col">
+        <div class="card">
+            <h5 class="card-header">คุณต้องการลบช่องจอด ใช่หรือไม่?</h5>
+            <div class="card-body">
+
+                <dl class="row">
+                    <dt class="col-sm-2">
+                        ชื่อ-สกุล
+                    </dt>
+                    <dd class="col-sm-10">
+                        @Html.DisplayFor(model => model.Name)
+                    </dd>
+                    <dt class="col-sm-2">
+                        ทะเบียนรถ
+                    </dt>
+                    <dd class="col-sm-10">
+                        @Html.DisplayFor(model => model.CarNumber)
+                    </dd>
+                   
+                </dl>
+                <br />
+                <form asp-action="Delete">
+                    <input type="hidden" asp-for="Id" />
+                    <input type="submit" value="ลบข้อมูล" class="btn btn-danger" /> |
+                    <a class="btn btn-warning" asp-action="Index">ยกเลิก</a>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

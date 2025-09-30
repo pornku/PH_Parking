@@ -1,0 +1,53 @@
+﻿@model IEnumerable<PH_Parking.Models.Slot>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+<div class="row">
+    <div class="col">
+        <div class="card">
+            <h5 class="card-header">รายการช่องจอด</h5>
+            <div class="card-body">
+                <p>
+                    <a asp-action="Create">เพิ่มช่องจอด</a>
+                </p>
+
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>ช่องจอดที่</th>
+                            <th>ราคา</th>
+                            <th>ใช้งาน</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.Name)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.Price)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.IsCheck)
+                                </td>
+                                <td>
+                                    <a asp-action="Edit" asp-route-id="@item.Id">แก้ไข</a> |
+                                    <a asp-action="Delete" asp-route-id="@item.Id">ลบ</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+

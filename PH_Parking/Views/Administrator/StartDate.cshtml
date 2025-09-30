@@ -1,0 +1,61 @@
+﻿@model PH_Parking.ViewModels.StartDateViewModel
+
+@{
+
+}
+
+<div class="row">
+    <div class="col">
+        <div class="card">
+            <h5 class="card-header">กำหนดวันจับสลาก</h5>
+            <div class="card-body">
+                <form asp-action="StartDate">
+                    <table class="table table-bordered">
+                        <tbody>
+                            <tr>
+                                <td align="right" valign="middle">วันที่ :</td>
+                                <td>
+                                    <input type="text" asp-for="SelectDate" class="form-control form_datetime" readonly placeholder="(ปีคริสต์ศักราช-เดือน-วัน ชั่วโมง:นาที)" />
+                                    <span asp-validation-for="SelectDate" class="text-danger"></span>
+                                </td>
+                            </tr>
+                            
+                            <tr>
+                                <td align="right"></td>
+                                <td>
+                                    <input type="submit" value="บันทึก" class="btn btn-primary" />
+                                    <a class="btn btn-warning" asp-action="Index" asp-controller="Home">ยกเลิก</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{ await Html.RenderPartialAsync("_ValidationScriptsPartial"); }
+
+    <link href="~/lib/bootstrap-datetimepicker/css/bootstrap-datetimepicker.css" rel="stylesheet" />
+
+    <script src="~/lib/bootstrap-datetimepicker/js/bootstrap-datetimepicker.js"></script>
+    <script src="~/lib/bootstrap-datetimepicker/js/locales/bootstrap-datetimepicker.th.js"></script>
+
+
+
+
+    <script type="text/javascript">
+        $(".form_datetime").datetimepicker(
+            {
+                format: 'yyyy-mm-dd hh:ii',//format: 'dd/mm/yyyy hh:ii',
+                autoclose: true,
+                todayBtn: true,
+                language: 'th',
+
+                //startView: 1, //0
+                minuteStep: 1,
+            });
+    </script>
+}

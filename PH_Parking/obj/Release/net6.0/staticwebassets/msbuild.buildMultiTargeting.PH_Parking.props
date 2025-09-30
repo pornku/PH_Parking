@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PH_Parking.props" />
+</Project>

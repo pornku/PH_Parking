@@ -1,0 +1,120 @@
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\bin\Debug\net5.0\EmailService.deps.json
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\bin\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\bin\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\WebApplication9\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+C:\Users\Daeng\Desktop\PH\EmailService\bin\Debug\net5.0\EmailService.deps.json
+C:\Users\Daeng\Desktop\PH\EmailService\bin\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\PH\EmailService\bin\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\PH\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+C:\Users\Daeng\Desktop\HIA\EmailService\bin\Debug\net5.0\EmailService.deps.json
+C:\Users\Daeng\Desktop\HIA\EmailService\bin\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\HIA\EmailService\bin\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\HIA\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+C:\Users\Daeng\Desktop\GMS\EmailService\bin\Debug\net5.0\EmailService.deps.json
+C:\Users\Daeng\Desktop\GMS\EmailService\bin\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\GMS\EmailService\bin\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\GMS\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\bin\Debug\net5.0\EmailService.deps.json
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\bin\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\bin\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\GMS - Copy\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - last\EmailService\bin\Debug\net5.0\EmailService.deps.json
+C:\Users\Daeng\Desktop\GMS - last\EmailService\bin\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - last\EmailService\bin\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\EmailService.pdb
+C:\Users\Daeng\Desktop\GMS - last\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+D:\Code\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.deps.json
+D:\Code\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.dll
+D:\Code\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.pdb
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.dll
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.pdb
+D:\Code\PH_Parking\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.dll
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.pdb
+D:\Dev\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.deps.json
+D:\Dev\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.dll
+D:\Dev\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.pdb
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+D:\Dev\PH_Parking\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+D:\DATA\Dev\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.deps.json
+D:\DATA\Dev\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.dll
+D:\DATA\Dev\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.pdb
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.dll
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.pdb
+D:\DATA\Dev\PH_Parking\EmailService\obj\Debug\net5.0\ref\EmailService.dll
+D:\_O_\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.deps.json
+D:\_O_\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.dll
+D:\_O_\PH_Parking\EmailService\bin\Debug\net5.0\EmailService.pdb
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.AssemblyReference.cache
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.GeneratedMSBuildEditorConfig.editorconfig
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfoInputs.cache
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.AssemblyInfo.cs
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.csproj.CoreCompileInputs.cache
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.dll
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\refint\EmailService.dll
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\EmailService.pdb
+D:\_O_\PH_Parking\EmailService\obj\Debug\net5.0\ref\EmailService.dll

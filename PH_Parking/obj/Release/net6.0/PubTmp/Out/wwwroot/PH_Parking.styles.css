@@ -1,0 +1,49 @@
+/* _content/PH_Parking/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-gieil12jfq] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-gieil12jfq] {
+  color: #0077cc;
+}
+
+.btn-primary[b-gieil12jfq] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-gieil12jfq], .nav-pills .show > .nav-link[b-gieil12jfq] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-gieil12jfq] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-gieil12jfq] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-gieil12jfq] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-gieil12jfq] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-gieil12jfq] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

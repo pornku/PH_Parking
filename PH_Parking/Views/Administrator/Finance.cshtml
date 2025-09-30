@@ -1,0 +1,95 @@
+﻿@model List<PH_Parking.ViewModels.FinanceViewModel>
+@{
+
+}
+
+<div class="row">
+    <div class="col">
+        <div class="card">
+            <h5 class="card-header">รายชื่อผู้แจ้งความต้องการ</h5>
+            <div class="card-body">
+                <div class="row">
+                    <div class="text-right">
+                        <form asp-action="Finance" class="form-inline float-sm-right">                            
+                            <b>คำค้นหา :</b>
+                            <input type="text" name="SearchString" value="@ViewBag.Search" />
+                            <button class="btn btn-success btn-sm my-1" type="submit">ค้นหา</button>
+                            @*<input class="btn btn-success btn-sm my-1 mr-sm-2" type="submit" value="Search" />*@                            
+                        </form>
+                    </div>
+                </div>
+                
+                <ul class="list-group mb-3">
+                    @{
+                        int row = 1;
+                    }
+                    @foreach (var item in Model)
+                    {
+                        <li class="list-group-item d-flex justify-content-between lh-condensed">
+                            <div>
+                                <h6 class="my-0">@row . @item.Name</h6>
+                                <small class="text-muted" style="margin-left:20px">email : @item.Email</small>
+                                <br />
+                                <small class="text-muted" style="margin-left:20px">ทะเบียนรถ : @item.CarNumber</small>
+                                <br />
+                                <small class="text-muted" style="margin-left:20px">เบอร์โทร : @item.Phone</small>
+                                <br>
+
+                                @if(item.Slot == "-")
+                                {
+                                    <p style="margin-left:20px" class="text-danger">ยังไม่จับสลาก</p>
+                                }
+                                else
+                                {
+                                    @if(item.check)
+                                    {
+                                        <a asp-action="Edit" asp-route-applicationUserId="@item.ApplicationUserId" asp-route-slotid="@item.SlotId" style="margin-left:20px" class="btn btn-sm btn-primary">ชำระเงิน</a>
+                                    }
+                                    else
+                                    {
+                                        <p style="margin-left:20px" class="text-danger">ชำระเงินแล้ว</p>
+                                    }                                   
+                                }                                
+                            </div>
+                            <span class="text-muted h4">ช่องจอดที่ได้ : @item.Slot</span>
+                            
+                        </li>
+
+                        row++;
+                    }
+
+                    @*<li class="list-group-item d-flex justify-content-between">
+                    <span>รวมทั้งหมด</span>
+                    <strong>2 รายการ</strong>
+                    </li>*@
+                </ul>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{ await Html.RenderPartialAsync("_ValidationScriptsPartial"); }
+
+    <link href="~/lib/bootstrap-datetimepicker/css/bootstrap-datetimepicker.css" rel="stylesheet" />
+
+    <script src="~/lib/bootstrap-datetimepicker/js/bootstrap-datetimepicker.js"></script>
+    <script src="~/lib/bootstrap-datetimepicker/js/locales/bootstrap-datetimepicker.th.js"></script>
+
+
+
+
+    <script type="text/javascript">
+        $(".form_datetime").datetimepicker(
+            {
+                format: 'yyyy-mm-dd hh:ii',//format: 'dd/mm/yyyy hh:ii',
+                autoclose: true,
+                todayBtn: true,
+                language: 'th',
+
+                //startView: 1, //0
+                minuteStep: 1,
+            });
+    </script>
+}

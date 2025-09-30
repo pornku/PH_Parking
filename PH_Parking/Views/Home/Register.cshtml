@@ -1,0 +1,154 @@
+﻿@using PH_Parking.ViewModels
+@model PH_Parking.ViewModels.RegisterViewModel
+
+@{
+    ViewData["Title"] = "ลงทะเบียน";
+
+}
+
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="staticBackdropLabel">เรียน คณาจารย์และบุคลากรคณะสาธารณสุขศาสตร์ทุกท่าน </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p style="text-indent:50px">หน่วยอาคารสถานที่ เรียนบุคลากรทุกท่านแจ้งความประสงค์จองและจับฉลากที่จอดรถยนต์คณะสาธารณสุขศาสตร์ประจำปี @ViewBag.Year <b>(รอบจอดวันที่ @ViewBag.RoundYear)</b> ผ่านระบบออนไลน์ได้ตั้งแต่วันที่ @ViewBag.RegisterDate โดยมีขั้นตอนดังนี้</p>
+                <div style="padding-left:50px">
+                    <p>
+                        <b>1. </b> @ViewBag.Description (<u><b>ส่วนช่องที่ 15 สำรองอาจารย์ต่างชาติ</b></u>)
+                    </p>
+                    <p>
+                        <b>2. </b> ระบบจะเปิดให้ทำการ<u><b>จับฉลากในวันที่ @ViewBag.ValueBetween</b></u> ผู้ที่ไม่ได้จับฉลากในช่วงเวลาที่กำหนดถือว่าท่านไม่ประสงค์จะเช่าที่จอดรถยนต์
+                    </p>
+                    <p>
+                        <b>3. </b> ผู้ที่จับฉลากได้ช่องจอดแล้วให้ชำระเงินได้ที่หน่วยการเงินได้ตั้งแต่วันที่ @ViewBag.PayDate หน่วยอาคารสถานที่จะได้ติดแผ่นทะเบียนรถให้ตรงกับช่องจอดของท่าน และสามารถนำรถยนต์เข้าจอดได้ในวันที่ @ViewBag.RoundYear
+                    </p>
+                </div>
+                <br />
+                <div class="row">
+                    <div class="col text-center">
+                        <img class="img-fluid" src="~/assets/brand/1.png" alt="">
+                        <img class="img-fluid" src="~/assets/brand/2.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal">ตกลง</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="row">
+    <div class="col-md-8 order-md-2">
+        <fieldset class="border p-2">
+            <legend class="w-auto">ลงทะเบียน (แจ้งความต้องการ)</legend>
+
+            <form asp-action="Register">
+
+                <div class="mb-3">
+                    <label asp-for="Email">Email<span style="color:red">*</span></label>
+                    <input asp-for="Email" class="form-control" placeholder="">                    
+                </div>
+                <div class="mb-3">
+                    <label asp-for="Password">รหัสผ่าน<span style="color:red">*</span></label>
+                    <input asp-for="Password" class="form-control" placeholder="">
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="ConfirmPassword">ยืนยันรหัสผ่าน<span style="color:red">*</span></label>
+                    <input asp-for="ConfirmPassword" class="form-control" placeholder="">
+                    <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                </div>
+
+
+                <div class="mb-3">
+                    <label asp-for="Name">ชื่อ-นามสกุล(มีคำนำหน้า)<span style="color:red">*</span></label>
+                    <input asp-for="Name" class="form-control" placeholder="">
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="CarNumber">ทะเบียนรถ<span style="color:red">*</span></label>
+                    <input asp-for="CarNumber" class="form-control" placeholder="" > 
+                    <span asp-validation-for="CarNumber" class="text-danger"></span>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="Phone">เบอร์โทรศัพท์</label>
+                    <input asp-for="Phone" class="form-control" placeholder="">   
+                    <span asp-validation-for="Phone" class="text-danger"></span>
+                </div>
+                <hr class="mb-4">
+                <div class="text-center">        
+                    @if (ViewBag.CheckRegister == "True")
+                    {
+                        <button class="btn btn-primary btn-lg btn-block" type="submit">บันทึกข้อมูล</button>
+                    }
+                    else
+                    {
+                        <b class="text-danger">ไม่อยู่ในช่วงเวลาที่ลงทะเบียน</b>
+                    }
+                    
+                    <br />
+                    <br />
+                    <b>ลงทะเบียนได้ตั้งแต่วันที่ @ViewBag.RegisterDate</b>
+                    
+                    
+                </div>
+            </form>
+        </fieldset>
+
+
+
+
+    </div>
+    <div class="col-md-4 order-md-1 mb-4">
+
+        <fieldset class="border p-2">
+            <legend class="w-auto">รายชื่อผู้แจ้งความต้องการ</legend>
+
+            <ul class="list-group mb-3">
+                @{
+                    int row = 1;
+                }
+                @foreach (var item in (List<FinanceViewModel>)@ViewBag.ls)
+                {
+                    <li class="list-group-item d-flex justify-content-between lh-condensed">
+                        <div>
+                            <h6 class="my-0">@row . @item.Name</h6>
+                            <small class="text-muted" style="margin-left:20px">ทะเบียนรถ : @item.CarNumber</small>
+                            @*<small class="text-muted" style="margin-left:20px">เบอร์โทร : @item.Phone</small>*@
+                        </div>
+                        <span class="text-muted h2">@item.Slot</span>
+                    </li>
+                    
+                    row++;
+                }
+            </ul>
+
+      </fieldset>
+    </div>
+    
+  </div>
+
+
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+
+    <script type="text/javascript">
+         
+        $(document).ready(function () {
+            $('#staticBackdrop').modal('show');
+        });
+    </script>
+
+}

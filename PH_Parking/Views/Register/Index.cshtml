@@ -1,0 +1,65 @@
+﻿@model IEnumerable<PH_Parking.Models.ApplicationUser>
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+<div class="row">
+    <div class="col">
+        <div class="card">
+            <h5 class="card-header">รายการผู้ลงทะเบียน</h5>
+            <div class="card-body">
+     
+                <div class="row">
+                    <div class="text-right">
+                        <form asp-action="Index" class="form-inline float-sm-right">
+                            <b>คำค้นหา :</b>
+                            <input type="text" name="SearchString" value="@ViewBag.Search" />
+                            <button class="btn btn-success btn-sm my-1" type="submit">ค้นหา</button>
+                            @*<input class="btn btn-success btn-sm my-1 mr-sm-2" type="submit" value="Search" />*@
+                        </form>
+                    </div>
+                </div>
+
+
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>ชื่อ-สกุล</th>
+                            <th>ทะเบียนรถ</th>
+                            <th>Email</th>
+                            <th>เบอร์โทรศัพท์</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.Name)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.CarNumber)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.Email)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(modelItem => item.Phone)
+                                </td>
+                                <td>
+                                    <a asp-action="Delete" asp-route-id="@item.Id">ลบ</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

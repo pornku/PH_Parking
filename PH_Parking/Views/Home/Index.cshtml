@@ -1,0 +1,128 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="row">
+
+    <div class="col text-center">
+        <a class="btn btn-lg btn-primary" asp-controller="Home" asp-action="Register">
+            <p style="padding-top:15px">ลงทะเบียน</p>
+        </a>
+        <button id="myBtn" class="btn btn-lg btn-warning" onclick="trytoredirect()" disabled>
+            <p id="demo" style="padding-top:15px">หมดเวลาจับสลาก</p>
+        </button>
+        <a class="btn btn-lg btn-info" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <p style="padding-top:15px">ผังลานจอด</p>
+        </a>
+    </div>
+</div>
+<br />
+<div class="row">
+    <div class="col text-center">
+        <h4>จับสลาก @ViewBag.StartDateString</h4>
+    </div>
+</div>
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">ผังลานจอด</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col">
+                        <img class="img-fluid" src="~/assets/brand/1.png" alt="" width="60%">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">
+                        <img class="img-fluid" src="~/assets/brand/2.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal">ปิด</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        // Set the date we're counting down to
+        var countDownDate = new Date("@ViewBag.StartDate").getTime();
+
+        // Update the count down every 1 second
+        var x = setInterval(function () {
+
+            // Get today's date and time
+            var now = new Date().getTime();    
+
+            // Find the distance between now and the count down date
+            var distance = countDownDate - now;
+
+            // Time calculations for days, hours, minutes and seconds
+            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Display the result in the element with id="demo"
+            // Display the result in the element with id="demo"
+            if (days === 0) {
+                document.getElementById("demo").innerHTML = "นับถอยหลังจับสลาก (" + hours + "ชั่วโมง "
+                    + minutes + "นาที " + seconds + "วินาที )";
+            }
+            else {
+                document.getElementById("demo").innerHTML = days + "วัน " + hours + "ชั่วโมง "
+                    + minutes + "นาที " + seconds + "วินาที";
+            }
+
+            // If the count down is finished, write some text
+            if (distance < 0) {
+                clearInterval(x);
+
+                if (distance > -21600000) { //21, 600,000
+                    document.getElementById("demo").innerHTML = "จับสลาก";
+                    document.getElementById("myBtn").disabled = false;
+                    // document.getElementById("demo").innerHTML = "หมดเวลาจับสลาก";
+                    // document.getElementById("myBtn").disabled = true;
+                }
+                else{
+                    document.getElementById("demo").innerHTML = "หมดเวลาจับสลาก";
+                    document.getElementById("myBtn").disabled = true;
+                }
+            }
+        }, 1000);
+
+        //-------------------------------------------------------------------
+        function trytoredirect() {
+
+            $.ajax({
+                type: "POST",
+                url: '@Url.Action("Redi2", "Home")',
+                data: '{}',
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (response) {
+                    window.location = response.redirectToUrl;
+                }
+            });
+        }
+
+
+
+    </script>
+
+
+    }

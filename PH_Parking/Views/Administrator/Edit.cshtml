@@ -1,0 +1,49 @@
+﻿@model PH_Parking.Models.RegistrationSlot
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+
+<div class="row">
+    <div class="col">
+        <div class="card">
+            <h5 class="card-header">ยืนยันการชำระเงิน</h5>
+            <div class="card-body">
+               
+                <form asp-action="Edit">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                    <input type="hidden" asp-for="SlotId" />
+                    <input type="hidden" asp-for="ApplicationUserId" />
+                    <input type="hidden" asp-for="Status" />
+                    <table class="table table-bordered">
+                        <tbody>
+                            <tr>
+                                <td align="right"><h3>ชื่อ-สกุล :</h3></td>
+                                <td><h3>@Model.ApplicationUser.Name</h3></td>
+                            </tr>
+                            <tr>
+                                <td align="right"><h3>ทะเบียนรถ :</h3></td>
+                                <td><h3>@Model.ApplicationUser.CarNumber</h3></td>
+                            </tr>
+                            <tr>
+                                <td align="right"><h3>ช่องจอดที่ได้ :</h3></td>
+                                <td><h3>@Model.Slot.Name</h3></td>
+                            </tr>
+                            <tr>
+                                <td align="right"><h3>ราคา :</h3></td>
+                                <td><h3>@Model.Slot.Price</h3></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="text-center">
+                        <button type="submit"  class="btn btn-primary">ยืนยันการชำระเงิน</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+</div>

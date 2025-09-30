@@ -1,0 +1,577 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\obj\\Release\\net6.0\\scopedcss\\projectbundle\\PH_Parking.bundle.scp.css",
+      "PackagePath": "staticwebassets\\PH_Parking.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\brand\\1.png",
+      "PackagePath": "staticwebassets\\assets\\brand\\1.png"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\brand\\2.png",
+      "PackagePath": "staticwebassets\\assets\\brand\\2.png"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\brand\\bootstrap-outline.svg",
+      "PackagePath": "staticwebassets\\assets\\brand\\bootstrap-outline.svg"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\brand\\bootstrap-solid.svg",
+      "PackagePath": "staticwebassets\\assets\\brand\\bootstrap-solid.svg"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\brand\\logo-thai-new.jpg",
+      "PackagePath": "staticwebassets\\assets\\brand\\logo-thai-new.jpg"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\brand\\p.png",
+      "PackagePath": "staticwebassets\\assets\\brand\\p.png"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\assets\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\assets\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\assets\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\assets\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\assets\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-Black.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-Black.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-BlackItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-Bold.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-Bold.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-ExtraBold.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-ExtraLight.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-Italic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-Italic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-Light.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-Light.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-LightItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-Medium.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-Medium.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-MediumItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-Regular.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-Regular.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-SemiBold.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-Thin.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-Thin.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\fonts\\Kanit-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\fonts\\Kanit-ThinItalic.ttf"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\css\\bootstrap-datetimepicker.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\css\\bootstrap-datetimepicker.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\css\\bootstrap-datetimepicker.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\css\\bootstrap-datetimepicker.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\bootstrap-datetimepicker.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\bootstrap-datetimepicker.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\bootstrap-datetimepicker.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\bootstrap-datetimepicker.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ar.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ar.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.az.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.az.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.bg.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.bg.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.bn.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.bn.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ca.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ca.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.cs.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.cs.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.da.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.da.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.de.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.de.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ee.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ee.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.el.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.el.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.es.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.es.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.fi.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.fi.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.fr.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.fr.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.he.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.he.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.hr.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.hr.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.hu.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.hu.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.hy.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.hy.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.id.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.id.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.is.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.is.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.it.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.it.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ja.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ja.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ka.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ka.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ko.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ko.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.lt.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.lt.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.lv.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.lv.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ms.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ms.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.nb.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.nb.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.nl.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.nl.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.no.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.no.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.pl.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.pl.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.pt-BR.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.pt-BR.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.pt.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.pt.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ro.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ro.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.rs-latin.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.rs-latin.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.rs.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.rs.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ru.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ru.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sk.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sk.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sl.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sl.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sv.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sv.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sw.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.sw.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.th.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.th.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.tr.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.tr.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ua.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.ua.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.uk.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.uk.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.zh-CN.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.zh-CN.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.zh-TW.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap-datetimepicker\\js\\locales\\bootstrap-datetimepicker.zh-TW.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\DATA\\Dev\\PH_Parking\\PH_Parking\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.PH_Parking.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.build.PH_Parking.props",
+      "PackagePath": "build\\PH_Parking.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.PH_Parking.props",
+      "PackagePath": "buildMultiTargeting\\PH_Parking.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildTransitive.PH_Parking.props",
+      "PackagePath": "buildTransitive\\PH_Parking.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

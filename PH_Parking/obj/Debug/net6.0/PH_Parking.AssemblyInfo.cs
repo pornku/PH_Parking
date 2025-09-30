@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PH_Parking")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1516f10c4230a74bfd818e8c5f0e74f394d9f0a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f141dccf54b09e4fe55453688259ce5d0f73d05")]
 [assembly: System.Reflection.AssemblyProductAttribute("PH_Parking")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PH_Parking")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

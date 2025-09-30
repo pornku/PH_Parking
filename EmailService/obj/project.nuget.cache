@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xNvhvRDzjSU=",
+  "dgSpecHash": "BM2ftS1hCTc=",
   "success": true,
-  "projectFilePath": "D:\\_O_\\PH_Parking\\EmailService\\EmailService.csproj",
+  "projectFilePath": "C:\\Users\\Daeng\\Documents\\GitHub\\PH_Parking\\EmailService\\EmailService.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Daeng\\.nuget\\packages\\mailkit\\2.6.0\\mailkit.2.6.0.nupkg.sha512",
     "C:\\Users\\Daeng\\.nuget\\packages\\microsoft.aspnetcore.http.features\\5.0.17\\microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",

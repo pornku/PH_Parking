@@ -11038,11 +11038,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\_O_\\PH_Parking\\PH_Parking\\PH_Parking.csproj",
+      "projectUniqueName": "C:\\Users\\Daeng\\Documents\\GitHub\\PH_Parking\\PH_Parking\\PH_Parking.csproj",
       "projectName": "PH_Parking",
-      "projectPath": "D:\\_O_\\PH_Parking\\PH_Parking\\PH_Parking.csproj",
+      "projectPath": "C:\\Users\\Daeng\\Documents\\GitHub\\PH_Parking\\PH_Parking\\PH_Parking.csproj",
       "packagesPath": "C:\\Users\\Daeng\\.nuget\\packages\\",
-      "outputPath": "D:\\_O_\\PH_Parking\\PH_Parking\\obj\\",
+      "outputPath": "C:\\Users\\Daeng\\Documents\\GitHub\\PH_Parking\\PH_Parking\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -11064,8 +11064,8 @@
         "net6.0": {
           "targetAlias": "net6.0",
           "projectReferences": {
-            "D:\\_O_\\PH_Parking\\EmailService\\EmailService.csproj": {
-              "projectPath": "D:\\_O_\\PH_Parking\\EmailService\\EmailService.csproj"
+            "C:\\Users\\Daeng\\Documents\\GitHub\\PH_Parking\\EmailService\\EmailService.csproj": {
+              "projectPath": "C:\\Users\\Daeng\\Documents\\GitHub\\PH_Parking\\EmailService\\EmailService.csproj"
             }
           }
         }
